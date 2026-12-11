@@ -66,13 +66,16 @@ I'm a full-stack developer passionate about **AI-powered applications**, elegant
 
 | Repo | Purpose | Stack |
 |------|---------|-------|
-| **blxckbook.jexxx.us** | Core platform engine | React 18 + Vite + Tailwind |
-| **dxsh.blxckbook.jexxx.us** | Admin control plane | React 19 + Radix UI + GSAP |
-| **nxt.jexxx.us** | AI persona engine | React + Gemini + ChromaDB |
-| **blxckbook-mobile** | Pocket app | React Native + Expo + Nativewind |
-| **jexxx.us-cli** | Headless executor | TypeScript + Commander |
+| **[jexxx.us-cli](https://github.com/blxckbooklabs/jexxx.us-cli)** | Command-line agent | TypeScript |
+| **[jexxx.us-mcp](https://github.com/blxckbooklabs/jexxx.us-mcp)** | MCP server for the API | TypeScript |
+| **[jexxx.us-skills](https://github.com/blxckbooklabs/jexxx.us-skills)** | Public agent skills | Markdown |
+| **[jexxx.us-api](https://github.com/blxckbooklabs/jexxx.us-api)** | API gateway | TypeScript |
+| **[homebrew-tap](https://github.com/blxckbooklabs/homebrew-tap)** | Homebrew tap for the CLI | Ruby |
+| **[blxckchat.jexxx.us](https://github.com/blxckbooklabs/blxckchat.jexxx.us)** | BYOK AI chat | TypeScript |
+| **[mini.blxckchat.jexxx.us](https://github.com/blxckbooklabs/mini.blxckchat.jexxx.us)** | Embeddable chat widget | TypeScript |
+| **[jexxx.us-desktop](https://github.com/blxckbooklabs/jexxx.us-desktop)** | Desktop app | TypeScript |
 
-All repos share authentication (Clerk), data (Supabase), and types via `@blxckbook/shared-types` monorepo packages.
+Public code lives under [BLXCKBOOK Labs](https://github.com/blxckbooklabs). The signed-in BLXCKBOOK surface is the xdmin app at `dxsh.blxckbook.jexxx.us`. Shared auth is Clerk. Shared data is Supabase. Shared types ship as `@blxckbook/shared-types`.
 
 ---
 
